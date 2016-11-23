@@ -1,1 +1,1 @@
-# Create tool here: https://tools.wmflabs.org/
+# Create tool by following the instructions at [https://wikitech.wikimedia.org/wiki/Help:Tool_Labs#Creating_a_new_Tool_account]: [https://tools.wmflabs.org/]
