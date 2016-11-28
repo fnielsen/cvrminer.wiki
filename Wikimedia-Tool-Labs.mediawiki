@@ -10,7 +10,7 @@
 
 == Updates ==
 # become cvrminer
-# source /www/python/venv/bin/activate
+# source ~/www/python/venv/bin/activate
 # cd ~/www/python/cvrminer ; git pull
 # If new requirements
 ## pip install -r ~/www/python/cvrminer/requirements.txt
