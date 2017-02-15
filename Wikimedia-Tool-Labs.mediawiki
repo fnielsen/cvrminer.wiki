@@ -17,4 +17,5 @@ cd ~/www/python/cvrminer ; git pull
 # If new requirements
 # pip install -r ~/www/python/cvrminer/requirements.txt
 webservice2 uwsgi-python restart
+tail -f ~/uwsgi.log  # look at web log
 ```
