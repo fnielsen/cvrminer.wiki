@@ -16,6 +16,7 @@ for company in cvr_mongo.iter_smiley_companies():
 Toolforge
 ---------
 ```
+become cvrminer
 webservice2 uwsgi-python restart
 tail -f ~/uwsgi.log  # look at web log
 ```
