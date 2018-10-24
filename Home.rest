@@ -12,3 +12,10 @@ cvr_mongo = CvrMongo()
 for company in cvr_mongo.iter_smiley_companies():
     print(Virksomhed(company).nyeste_navn)
 ```
+
+Toolforge
+---------
+```
+webservice2 uwsgi-python restart
+tail -f ~/uwsgi.log  # look at web log
+```
