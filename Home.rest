@@ -17,6 +17,7 @@ Toolforge
 ---------
 ```
 become cvrminer
-webservice2 uwsgi-python restart
+# webservice2 uwsgi-python restart
+webservice --backend=kubernetes python2 restart
 tail -f ~/uwsgi.log  # look at web log
 ```
