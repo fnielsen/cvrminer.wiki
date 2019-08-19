@@ -17,7 +17,10 @@ Toolforge
 ---------
 ```
 become cvrminer
-# webservice2 uwsgi-python restart
-webservice --backend=kubernetes python2 restart
+webservice --backend=kubernetes python shell
+source ~/www/python/venv/bin/activate
+cd ~/www/python/cvrminer ; git pull
+logout
+webservice --backend=kubernetes python restart
 tail -f ~/uwsgi.log  # look at web log
 ```
